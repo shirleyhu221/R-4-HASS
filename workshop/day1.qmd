@@ -1,7 +1,7 @@
 ---
 title: "Day 1 — Foundations"
 subtitle: "R-4-HASS Workshop · LMU Blockseminar"
-date: "2026-12-18" This is my first R workshop.
+date: "2026-12-18" 
 format:
   html:
     toc: true
@@ -13,6 +13,7 @@ execute:
   warning: false
   message: false
 ---
+My first day of R
 
 Welcome to Day 1. We're going to spend today setting up your working environment, getting you onto GitHub, and giving you your first hands-on experience of a full data analysis workflow in R. By the end of the day you'll have:
 

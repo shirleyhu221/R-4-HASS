@@ -15,6 +15,7 @@ execute:
 ---
 # Day 1 — my first commit from RStudio`
 
+
 Welcome to Day 1. We're going to spend today setting up your working environment, getting you onto GitHub, and giving you your first hands-on experience of a full data analysis workflow in R. By the end of the day you'll have:
 
 - A working R project called `R-4-HASS` with a sensible folder structure
